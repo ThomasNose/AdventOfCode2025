@@ -9,7 +9,7 @@ class safeLock:
         for val in range(num):
             if method == "L":
                 #[(tmp + 99) % 100 for val in range(num)]
-                tmp = (tmp + 99) % 100
+                tmp = (tmp - 1) % 100
             if method == "R":
                 #[(tmp + 1) % 100 for val in range(num)]
                 tmp = (tmp + 1) % 100 
